@@ -45,6 +45,7 @@ For them the useful product is not one best model but a pipeline that **makes th
 ## 🏗️ Architecture
 
 ```mermaid
+%%{init: {"htmlLabels": false}}%%
 flowchart LR
     U(["📄 CSV upload"]):::input --> DG["🩺 Diagnose<br/>frequency, gaps, season"]:::rule
     DG --> RV["📏 RevIN<br/>one scale for every model"]:::rule
